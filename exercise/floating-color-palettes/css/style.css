@@ -1,0 +1,45 @@
+.color-palettes {
+    padding: 24px;
+    margin: 24px;
+    text-align: center;
+    box-shadow: 6px 6px 12px #989898;
+    border-radius: 20px;
+}
+.color {
+    margin: 24px;
+    padding: 24px;
+    border-radius: 20px;
+}
+#cla {
+    background-color: #ff006e;
+    color: #fff;
+}
+#clb {
+    background-color:#fb5607;
+    color: #fff;
+}
+#clc {
+    background-color: #ffbe0b;
+}
+#cld {
+    background-color: #03045e;
+    color: #ffbe0b;
+}
+#cle {
+    background-color:#023e8a ;
+    color: #989898;
+}
+#clf {
+    background-color:#b3b6b7 ;
+}
+#clg {
+    background-color:#183a37 ;
+    color: antiquewhite;
+}
+#clh {
+    background-color: #3a5a40;
+    color: burlywood;
+}
+#cli {
+    background-color: #386641;
+}

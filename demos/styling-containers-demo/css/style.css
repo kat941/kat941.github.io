@@ -1,0 +1,12 @@
+.card {
+    padding: 24px;
+    background-color: palevioletred;
+    margin: 24px;
+}
+#c1 {
+    background-color: lightgreen;
+    box-shadow: ;
+}
+#c2 {
+    background-color: lightblue;
+}
