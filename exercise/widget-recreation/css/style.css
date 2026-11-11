@@ -1,0 +1,32 @@
+#weather {
+    background-color: lightskyblue;
+    display: flex;
+    align-items: center;
+    width: max-content;
+    border-radius: 40px;
+    color: #fff;
+    padding: 12px 30px;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+#weather-icon {
+    width: 35px;
+    height: auto;
+    margin: 15px;
+}
+#temp {
+    font: 20px;
+    margin: 0px 20px 0px 0px;
+}
+#time {
+    margin-left: 18px;
+    font-weight: bold;
+    margin:0px 20px 0px 0px;
+}
+#date-lo {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    vertical-align: middle;
+    justify-content: end;
+}
