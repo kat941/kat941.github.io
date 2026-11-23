@@ -1,0 +1,29 @@
+.layout {
+    display: flex;
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: flex-start;
+}
+#main {
+    flex: 2;
+}
+#sidebar {
+    flex: 1;
+}
+#sidebar {
+    margin-bottom: 24px;
+}
+#sidebar h2 {
+    padding: 10px 12px;
+    font-size: 1.1rem;
+}
+#sidebar li {
+    border-bottom: 1px Solid currentColor;
+}
+#sidebar a {
+    display: block;
+    padding: 10px 4px;
+    text-decoration: none;
+    color: inherit;
+}

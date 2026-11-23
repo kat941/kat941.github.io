@@ -1,0 +1,12 @@
+#navbar {
+    background-color:blue;
+}
+div a {
+    color: white;
+}
+p a {
+    color: blueviolet;ds
+}
+a.warning {
+    color: hotpink;
+}

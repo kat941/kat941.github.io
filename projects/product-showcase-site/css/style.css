@@ -1,0 +1,42 @@
+body {
+    margin: 0px;
+    font font-family: sans-serif;
+}
+.single colum {
+    width: 80%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 50px 0px;
+}
+.section-one {
+    background-color: plum;
+}
+.section-two {
+    background-color: pink;
+}
+.section-three {
+    background-color: aqua;
+}
+.section-four {
+    background-color: bisque;
+}
+h1, h2 {
+    font-family: sans-serif;
+}
+img {
+    width: 100%;
+    height: auto;
+}
+btn {
+    display: inline-block;
+    background-color: #555;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.btn:hover {
+    background-color: #444444;
+}
