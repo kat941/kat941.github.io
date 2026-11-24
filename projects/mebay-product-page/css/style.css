@@ -1,0 +1,32 @@
+* {
+    box-sizing:border-box;
+}
+body {
+margin: 0px;
+font-family: sans-serif;
+}
+img {
+    width: 100%Z;
+    object-fit: cover;
+}
+#three-column-layout {
+    display: flex;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 24px;
+    align-items: flex-start;
+}
+#thumbnails-column {
+    flex: 0 0 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#thumbnails-column img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border: 1px solidcolore #e5e5e5;
+    border-radius: 8px;
+    cursor: pointer;
+}
