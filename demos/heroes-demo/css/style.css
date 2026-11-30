@@ -1,0 +1,58 @@
+* {
+    box-sizing:border-box;
+}
+body {
+margin: 0px;
+font-family: sans-serif;
+}
+img {
+    width: 100%Z;
+    object-fit: cover;
+}
+.btn {
+    background-color: palevioletred;
+    border: 0.5px solid #111;
+    padding: 12 px 24px;
+    display: inline-block;
+    box-shadow: 2px 2px 5px #1115;
+    text-decoration: none;
+    color: #111;
+    transition: box-shadow 0.5s;
+}
+.sc {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0px auto;
+}
+.centered-hero {
+    background-image: url("../images/stars-on-velvet.jpg");
+    background-size: cover;
+    height: 100vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.content h1{
+    font-size: 72px;
+    margin: opx;
+}
+.content p {
+    font-size: 36px;
+    margin: 12px opx 36px;
+}
+.content .btn {
+    font-size: 26px;
+}
+.side-hero {
+    height: 100vh;
+    background-image: url(../images/lonely-ocean.jpg);
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    justify-content: flex-end;
+}
+.side-hero .content {
+    margin-right: 5%;
+}
